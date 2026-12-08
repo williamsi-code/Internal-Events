@@ -4087,3 +4087,56 @@ select optgroup option{
 }
 .edit-link.danger{color:var(--crimson)}
 .edit-link.danger:hover{text-decoration:underline}
+/* Append these to the end of src/app/globals.css */
+
+/* ============================================================
+   Email settings
+   ============================================================ */
+
+.email-prefs h3{
+  font-family:Spectral,Georgia,serif;
+  font-size:1.05rem;font-weight:600;
+  margin:1.75rem 0 .3rem;
+}
+.email-prefs h3:first-of-type{margin-top:1.25rem}
+
+.cadence-choices{display:flex;flex-direction:column;gap:.4rem;margin-top:.7rem}
+.cadence{
+  display:flex;gap:.7rem;align-items:flex-start;
+  padding:.8rem .9rem;border:1px solid var(--rule);
+  border-radius:3px;cursor:pointer;background:var(--surface);
+}
+.cadence:hover{border-color:var(--slate)}
+.cadence.picked{border-color:var(--crimson);background:var(--crimson-soft)}
+.cadence input{accent-color:var(--crimson);margin:.2rem 0 0;flex:none}
+.cadence-label{display:block;font-weight:500;font-size:.93rem}
+.cadence-note{display:block;font-size:.79rem;color:var(--slate);margin-top:.15rem}
+
+.pref-groups{display:flex;flex-direction:column;gap:.3rem;margin-top:.7rem}
+.pref-groups.muted{opacity:.45}
+.pref-group{
+  display:flex;gap:.7rem;align-items:flex-start;
+  padding:.65rem .8rem;border:1px solid var(--rule);
+  border-radius:3px;cursor:pointer;background:var(--surface);
+}
+.pref-groups.muted .pref-group{cursor:default}
+.pref-group input{accent-color:var(--crimson);margin:.2rem 0 0;flex:none}
+.pref-label{display:block;font-size:.91rem}
+.pref-note{display:block;font-size:.77rem;color:var(--slate);margin-top:.1rem}
+
+/* ---------- the back office view ---------- */
+.email-config{
+  display:grid;gap:.6rem 1.5rem;
+  grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+  margin:1.5rem 0 1rem;padding:1rem 1.1rem;
+  background:var(--paper);border:1px solid var(--rule);border-radius:3px;
+}
+.email-config dt{
+  font-size:.66rem;text-transform:uppercase;letter-spacing:.09em;
+  color:var(--slate);font-weight:500;
+}
+.email-config dd{margin:.15rem 0 0;font-size:.85rem;overflow-wrap:anywhere}
+
+@media(max-width:600px){
+  .cadence,.pref-group{padding:.7rem}
+}
